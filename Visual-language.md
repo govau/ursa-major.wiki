@@ -12,4 +12,13 @@ This page will serve as guidance for visual language used in the ursa-major proj
 
 <a href="https://jfly.uni-koeln.de/color/"><img src="https://user-images.githubusercontent.com/20184809/80567746-26fb6500-8a39-11ea-9336-5ee39b9e1469.png" width="450px" /> </a>
 
+## How to choose the right graph for your data
 
+## Line charts
+
+### When to use?
+
+### Tips/guidelines
+
+- Max three lines per chart
+- Grid lines assist in visualising where the data corresponds on each axis
