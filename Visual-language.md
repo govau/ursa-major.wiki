@@ -20,6 +20,7 @@ This page will serve as guidance for visual language used in the ursa-major proj
 <a href="https://uxdesign.cc/designing-charts-principles-every-designer-should-know-part-2-ce1e06af56fc"><img witdh="450px" src="https://user-images.githubusercontent.com/20184809/80655761-d2043100-8ac2-11ea-9ce5-d53aad369d06.png" /> </a>
 - For line charts: max three lines per chart
 - Grid lines assist in visualising where the data corresponds on each axis
+- Use visualisations that are responsive on all devices. Often it can help to have various static visualisations for different device sizes. [5](https://www.webdesignerdepot.com/2018/07/10-data-visualization-best-practices-for-the-web/)
 
 ## Selecting the right graph:
 
