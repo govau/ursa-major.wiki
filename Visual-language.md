@@ -1,5 +1,6 @@
 This page will serve as guidance for visual language used in the ursa-major project. The aim is to provide a set of rules and guidelines to follow when creating new visualisations.
 
+
 ## Accessibility
 
 ### Tips for accessibility
@@ -15,6 +16,7 @@ This page will serve as guidance for visual language used in the ursa-major proj
 
 ## General tips
 
+- The number one rule, and starting point: **What questions do you want the visualisation to answer**
 - Tooltips should show *optional* information
 - Use horizontal bar charts if there are long labels. [4](https://uxdesign.cc/designing-charts-principles-every-designer-should-know-part-2-ce1e06af56fc)
 <a href="https://uxdesign.cc/designing-charts-principles-every-designer-should-know-part-2-ce1e06af56fc"><img witdh="450px" src="https://user-images.githubusercontent.com/20184809/80655761-d2043100-8ac2-11ea-9ce5-d53aad369d06.png" /> </a>
